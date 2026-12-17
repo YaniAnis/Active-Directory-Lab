@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="900" height="520" fill="#0d1117"/>
+  <text x="450" y="35" fill="#e6edf3" font-size="20" font-weight="bold" text-anchor="middle">AD Home Lab — Network Topology</text>
+  <text x="450" y="58" fill="#8b949e" font-size="13" text-anchor="middle">VMware Host-only network (VMnet1) · 192.168.10.0/24 · Domain: lab.local</text>
+
+  <!-- Switch bar -->
+  <rect x="80" y="110" width="740" height="10" rx="5" fill="#30363d"/>
+  <text x="450" y="100" fill="#8b949e" font-size="12" text-anchor="middle">VMnet1 (Host-only virtual switch)</text>
+
+  <!-- DC01 -->
+  <g>
+    <rect x="60" y="150" width="150" height="100" rx="8" fill="#1f6feb" opacity="0.15" stroke="#1f6feb" stroke-width="2"/>
+    <text x="135" y="178" fill="#58a6ff" font-size="13" font-weight="bold" text-anchor="middle">DC01</text>
+    <text x="135" y="196" fill="#c9d1d9" font-size="11" text-anchor="middle">Windows Server 2022</text>
+    <text x="135" y="212" fill="#c9d1d9" font-size="11" text-anchor="middle">AD DS + DNS</text>
+    <text x="135" y="232" fill="#8b949e" font-size="11" text-anchor="middle">192.168.10.10</text>
+    <line x1="135" y1="150" x2="135" y2="120" stroke="#30363d" stroke-width="2"/>
+  </g>
+
+  <!-- USER1 -->
+  <g>
+    <rect x="240" y="150" width="140" height="100" rx="8" fill="#3fb950" opacity="0.12" stroke="#3fb950" stroke-width="2"/>
+    <text x="310" y="178" fill="#56d364" font-size="13" font-weight="bold" text-anchor="middle">USER1</text>
+    <text x="310" y="196" fill="#c9d1d9" font-size="11" text-anchor="middle">Windows 11 Pro</text>
+    <text x="310" y="212" fill="#c9d1d9" font-size="11" text-anchor="middle">Domain client</text>
+    <text x="310" y="232" fill="#8b949e" font-size="11" text-anchor="middle">192.168.10.11</text>
+    <line x1="310" y1="150" x2="310" y2="120" stroke="#30363d" stroke-width="2"/>
+  </g>
+
+  <!-- USER2 -->
+  <g>
+    <rect x="400" y="150" width="140" height="100" rx="8" fill="#3fb950" opacity="0.12" stroke="#3fb950" stroke-width="2"/>
+    <text x="470" y="178" fill="#56d364" font-size="13" font-weight="bold" text-anchor="middle">USER2</text>
+    <text x="470" y="196" fill="#c9d1d9" font-size="11" text-anchor="middle">Windows 11 Pro</text>
+    <text x="470" y="212" fill="#c9d1d9" font-size="11" text-anchor="middle">Domain client</text>
+    <text x="470" y="232" fill="#8b949e" font-size="11" text-anchor="middle">192.168.10.12</text>
+    <line x1="470" y1="150" x2="470" y2="120" stroke="#30363d" stroke-width="2"/>
+  </g>
+
+  <!-- DEBIAN -->
+  <g>
+    <rect x="560" y="150" width="140" height="100" rx="8" fill="#d29922" opacity="0.15" stroke="#d29922" stroke-width="2"/>
+    <text x="630" y="178" fill="#e3b341" font-size="13" font-weight="bold" text-anchor="middle">DEBIAN</text>
+    <text x="630" y="196" fill="#c9d1d9" font-size="11" text-anchor="middle">Debian (web server)</text>
+    <text x="630" y="212" fill="#c9d1d9" font-size="11" text-anchor="middle">realmd + sssd</text>
+    <text x="630" y="232" fill="#8b949e" font-size="11" text-anchor="middle">192.168.10.20</text>
+    <line x1="630" y1="150" x2="630" y2="120" stroke="#30363d" stroke-width="2"/>
+  </g>
+
+  <!-- LINUX LITE -->
+  <g>
+    <rect x="720" y="150" width="140" height="100" rx="8" fill="#d29922" opacity="0.15" stroke="#d29922" stroke-width="2"/>
+    <text x="790" y="178" fill="#e3b341" font-size="13" font-weight="bold" text-anchor="middle">LINUX</text>
+    <text x="790" y="196" fill="#c9d1d9" font-size="11" text-anchor="middle">Linux Lite</text>
+    <text x="790" y="212" fill="#c9d1d9" font-size="11" text-anchor="middle">realmd + sssd</text>
+    <text x="790" y="232" fill="#8b949e" font-size="11" text-anchor="middle">192.168.10.21</text>
+    <line x1="790" y1="150" x2="790" y2="120" stroke="#30363d" stroke-width="2"/>
+  </g>
+
+  <!-- KALI (unjoined, separate) -->
+  <g>
+    <rect x="370" y="320" width="160" height="100" rx="8" fill="#f85149" opacity="0.12" stroke="#f85149" stroke-width="2" stroke-dasharray="5,4"/>
+    <text x="450" y="348" fill="#ff7b72" font-size="13" font-weight="bold" text-anchor="middle">KALI (unjoined)</text>
+    <text x="450" y="366" fill="#c9d1d9" font-size="11" text-anchor="middle">Attacker / pentest box</text>
+    <text x="450" y="382" fill="#c9d1d9" font-size="11" text-anchor="middle">Outside the domain</text>
+    <text x="450" y="402" fill="#8b949e" font-size="11" text-anchor="middle">192.168.10.30</text>
+  </g>
+  <line x1="450" y1="320" x2="450" y2="120" stroke="#f85149" stroke-width="2" stroke-dasharray="5,4"/>
+
+  <!-- Legend -->
+  <g>
+    <rect x="60" y="460" width="14" height="14" fill="#1f6feb" opacity="0.4"/>
+    <text x="80" y="471" fill="#8b949e" font-size="11">Domain Controller</text>
+    <rect x="220" y="460" width="14" height="14" fill="#3fb950" opacity="0.4"/>
+    <text x="240" y="471" fill="#8b949e" font-size="11">Windows clients (joined)</text>
+    <rect x="420" y="460" width="14" height="14" fill="#d29922" opacity="0.4"/>
+    <text x="440" y="471" fill="#8b949e" font-size="11">Linux clients (realm-joined)</text>
+    <rect x="640" y="460" width="14" height="14" fill="#f85149" opacity="0.4"/>
+    <text x="660" y="471" fill="#8b949e" font-size="11">Unjoined attacker box</text>
+  </g>
+
+  <text x="450" y="500" fill="#484f58" font-size="11" text-anchor="middle">Domain: lab.local (NetBIOS: LAB)</text>
+</svg>
